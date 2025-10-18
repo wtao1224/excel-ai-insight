@@ -24,7 +24,7 @@
     }
   ],
   "env": {
-    "OPENAI_API_KEY": "@openai-api-key",
+    "OPENAI_API_KEY": "sk-wrknoxljjwpsmixuhgapwnhcbrpgzfuqijvsazrkkembntbo",
     "OPENAI_BASE_URL": "@openai-base-url"
   }
 }
